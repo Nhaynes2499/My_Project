@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/weekly-schedule",
+      "schedule": "0 0 * * 0"
+    },
+    {
+      "path": "/api/cron/morning-notification",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/evening-notification",
+      "schedule": "30 20 * * *"
+    }
+  ]
+}
